@@ -1,0 +1,13 @@
+Lyrebird Studio — Open-Core Dual License
+========================================
+
+1. Open-Source Components (MIT License):
+   `lyrebird_studio_ui.py`, `launch_studio.bat`, recipes, and benchmark utilities
+   are licensed under the MIT License. You may freely inspect, modify, and audit
+   the UI shell and FP16 verification runtime.
+
+2. Precompiled Native Core Binaries (Proprietary Free-to-Use License):
+   Precompiled native binary extensions distributed via GitHub Releases are
+   provided free of charge for local non-commercial and evaluation use.
+   Reverse engineering, decompilation, binary patching, or unauthorized
+   redistribution of the native core binaries is prohibited.
